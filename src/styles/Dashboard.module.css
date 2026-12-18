@@ -1,0 +1,81 @@
+.authContainer {
+  display: flex;
+  min-height: 100vh;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+}
+
+.authContent {
+  background: white;
+  padding: 2rem;
+  border-radius: 0.5rem;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+}
+
+.authTitle {
+  font-size: 1.875rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  text-align: center;
+  color: #1a202c;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+}
+
+.authFormGroup {
+  margin-bottom: 1rem;
+}
+
+.authLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #1a202c;
+}
+
+.authLink {
+  text-align: center;
+  margin-top: 1rem;
+  color: #1a202c;
+}
+
+.authLink a {
+  color: #0066cc;
+  font-weight: 500;
+}
+
+.dashboardTitle {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #1a202c;
+}
+
+.dashboardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.dashboardCard {
+  background: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+}
+
+.dashboardCard h3 {
+  margin-bottom: 0.75rem;
+  color: #1a202c;
+}
+
+.dashboardCard p {
+  color: #64748b;
+  font-size: 0.875rem;
+}
